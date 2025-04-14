@@ -1,0 +1,5 @@
+GameData:/Localisation/ModTest/COMPANIES.csv
+GameData:/Localisation/ModTest/INTERFACE_INGAME.csv
+GameData:/Localisation/ModTest/INTERFACE_OUTGAME.csv
+GameData:/Localisation/ModTest/PLATOONS.csv
+GameData:/Localisation/ModTest/UNITS.csv

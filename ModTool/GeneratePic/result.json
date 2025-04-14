@@ -1,0 +1,1004 @@
+[
+    {
+        "units": [
+            "MotRifles_CMD_SOV"
+        ],
+        "background": "Command",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap"
+        ],
+        "replace": "AKM_Command_Uniform_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_CMD_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MotRifles_RPG22_SOV",
+            "MotRifles_SOV",
+            "MotRifles_BTR_SOV",
+            "MotRifles_HMG_SOV"
+        ],
+        "background": "FullSquad",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_FullSquad_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_RPG22_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_BTR_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_HMG_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MotRifles_Metis_SOV"
+        ],
+        "background": "FullSquad",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap",
+            "Sunglasses"
+        ],
+        "replace": "AKM_FullSquad_Uniform_Cap_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_Metis_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MotRifles_CMD_TTsko_SOV"
+        ],
+        "background": "Command",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "AKM_Command_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_CMD_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MotRifles_TTsko_SOV",
+            "MotRifles_BTR_TTsko_SOV",
+            "MotRifles_HMG_TTsko_SOV"
+        ],
+        "background": "FullSquad",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_FullSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_BTR_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_HMG_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MotRifles_Metis_TTsko_SOV"
+        ],
+        "background": "FullSquad",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap",
+            "Sunglasses"
+        ],
+        "replace": "AKM_FullSquad_Camouflage_Cap_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MotRifles_Metis_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_CMD_SOV"
+        ],
+        "background": "Command",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap",
+            "Sunglasses"
+        ],
+        "replace": "AKM_Command_Uniform_Cap_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_CMD_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_Flam_SOV",
+            "Engineers_SOV"
+        ],
+        "background": "Engineer",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_Engineer_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Flam_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_CMD_TTsko_SOV"
+        ],
+        "background": "Command",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap",
+            "Sunglasses"
+        ],
+        "replace": "AKM_Command_Camouflage_Cap_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_CMD_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_TTsko_SOV",
+            "Engineers_Flam_TTsko_SOV"
+        ],
+        "background": "Engineer",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_Engineer_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Flam_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_NSV_SOV",
+            "HMGteam_PKM_SOV"
+        ],
+        "background": "Hmg",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_Hmg_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_NSV_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_PKM_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_AGS17_SOV"
+        ],
+        "background": "Hmg",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap"
+        ],
+        "replace": "AKM_Hmg_Uniform_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_AGS17_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_NSV_TTsko_SOV",
+            "HMGteam_PKM_TTsko_SOV"
+        ],
+        "background": "Hmg",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_Hmg_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_NSV_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_PKM_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_AGS17_TTsko_SOV"
+        ],
+        "background": "Hmg",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "AKM_Hmg_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HMGteam_AGS17_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_Fagot_SOV",
+            "ATteam_Konkurs_SOV"
+        ],
+        "background": "Atgm",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_Atgm_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/ATteam_Fagot_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/ATteam_Konkurs_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_Konkurs_TTsko_SOV",
+            "ATteam_KonkursM_TTsko_SOV"
+        ],
+        "background": "Atgm",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_Atgm_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/ATteam_Konkurs_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/ATteam_KonkursM_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_RCL_SPG9_SOV"
+        ],
+        "background": "Rcl",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_Rcl_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/ATteam_RCL_SPG9_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "FireSupport_TTsko_SOV"
+        ],
+        "background": "Rcl",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_Rcl_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/FireSupport_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HvyScout_SOV"
+        ],
+        "background": "Scout",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap"
+        ],
+        "replace": "AKM_Scout_Uniform_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HvyScout_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Scout_SOV",
+            "Engineers_Scout_SOV"
+        ],
+        "background": "Scout",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Helmet"
+        ],
+        "replace": "AKM_Scout_Uniform_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Scout_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HvyScout_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Scout_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Scout_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "HvyScout_TTsko_SOV"
+        ],
+        "background": "Scout",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "AKM_Scout_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HvyScout_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Scout_TTsko_SOV",
+            "Engineers_Scout_TTsko_SOV"
+        ],
+        "background": "Scout",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "AKM_Scout_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Scout_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/HvyScout_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Scout_TTsko_SOV.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/Engineers_Scout_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MANPAD_Igla_SOV"
+        ],
+        "background": "Manpad",
+        "character": "AKM",
+        "attachments": [
+            "Uniform",
+            "Cap",
+            "Sunglasses"
+        ],
+        "replace": "AKM_Manpad_Uniform_Cap_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MANPAD_Igla_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "MANPAD_Igla_TTsko_SOV"
+        ],
+        "background": "Manpad",
+        "character": "AKM",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "AKM_Manpad_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/PACT/MANPAD_Igla_TTsko_SOV.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineer_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "M16Young_Command_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/AeroEngineer_CMD_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Airborne_Engineer_CMD_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Engineer_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_US"
+        ],
+        "background": "Engineer",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16Young_Engineer_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/AeroEngineers_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Airborne_Engineers_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Engineers_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Engineers_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_Flash_US"
+        ],
+        "background": "Engineer",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_Engineer_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Airborne_Engineers_Flash_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Engineers_Flash_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Engineers_Dragon_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_FullSquad_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Engineers_Dragon_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_half_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "M16_Command_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_half_LAW_US"
+        ],
+        "background": "HalfSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_HalfSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_LAW_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_half_Dragon_US",
+            "Rifles_half_AT4_US"
+        ],
+        "background": "HalfSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16_HalfSquad_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_Dragon_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_Dragon_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap",
+            "Goggles"
+        ],
+        "replace": "M16_Command_Camouflage_Cap_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/AeroRifles_CMD_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_CMD_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_LAW_US",
+            "Rifles_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LightRifles_RCL_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_LAW_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/AeroRifles_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_Engineers_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16Young_Command_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Engineers_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_Engineers_M67_US",
+            "NatGuard_Engineers_US"
+        ],
+        "background": "Engineer",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_Engineer_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Engineers_M67_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Engineers_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_Engineers_Flam_US"
+        ],
+        "background": "Engineer",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Sunglasses"
+        ],
+        "replace": "M16Young_Engineer_Camouflage_Helmet_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Engineers_Flam_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_half_CMD_NG_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Command_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_CMD_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_half_Dragon_NG_US",
+            "Rifles_half_LAW_NG_US"
+        ],
+        "background": "HalfSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_HalfSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_Dragon_NG_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_half_LAW_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Command_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_Dragon_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_Dragon_US.png"
+        ]
+    },
+    {
+        "units": [
+            "NatGuard_LAW_US",
+            "NatGuard_M67_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Sunglasses"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_LAW_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/NatGuard_M67_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rangers_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap",
+            "Goggles"
+        ],
+        "replace": "M16_Command_Camouflage_Cap_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rangers_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Ranger_Dragon_US",
+            "Ranger_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Ranger_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Ranger_US.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_RCL_M40A1_NG_US"
+        ],
+        "background": "Rcl",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Rcl_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/ATteam_RCL_M40A1_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_TOW_US"
+        ],
+        "background": "Atgm",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "M16_Atgm_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/ATteam_TOW_US.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_ITOW_NG_US",
+            "ATteam_ITOW_US"
+        ],
+        "background": "Atgm",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Atgm_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/ATteam_ITOW_NG_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/ATteam_ITOW_US.png"
+        ]
+    },
+    {
+        "units": [
+            "ATteam_TOW2_US"
+        ],
+        "background": "Atgm",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16_Atgm_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/ATteam_TOW2_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_Cavalry_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_FullSquad_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LightRifles_RCL_US.png"
+        ]
+    },
+    {
+        "units": [
+            "AeroRifles_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Sunglasses"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet_Sunglasses.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/AeroRifles_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Rifles_HMG_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_HMG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_M60_NG_US",
+            "HMGteam_M2HB_NG_US"
+        ],
+        "background": "Hmg",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16_Hmg_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HMGteam_M60_NG_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HMGteam_M2HB_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "HMGteam_M60_US",
+            "HMGteam_M2HB_US"
+        ],
+        "background": "Hmg",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Hmg_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HMGteam_M60_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HMGteam_M2HB_US.png"
+        ]
+    },
+    {
+        "units": [
+            "LightRifles_CMD_US"
+        ],
+        "background": "Command",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Cap"
+        ],
+        "replace": "M16_Command_Camouflage_Cap.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Rifles_CMD_US.png"
+        ]
+    },
+    {
+        "units": [
+            "LightRifles_RCL_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LightRifles_RCL_US.png"
+        ]
+    },
+    {
+        "units": [
+            "LightRifles_LAW_US"
+        ],
+        "background": "FullSquad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_FullSquad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LightRifles_RCL_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Unit_Scout_US"
+        ],
+        "background": "Scout",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_Scout_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Scout_US.png"
+        ]
+    },
+    {
+        "units": [
+            "LRRP_CEWI_US",
+            "LRRP_US"
+        ],
+        "background": "Scout",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Cap",
+            "Goggles"
+        ],
+        "replace": "M16Young_Scout_Camouflage_Cap_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LRRP_CEWI_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/LRRP_US.png"
+        ]
+    },
+    {
+        "units": [
+            "Scout_NG_US"
+        ],
+        "background": "Scout",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16Young_Scout_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HvyScout_NG_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/Scout_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "HvyScout_NG_Dragon_US",
+            "HvyScout_NG_US"
+        ],
+        "background": "Scout",
+        "character": "M16Young",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16Young_Scout_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HvyScout_NG_Dragon_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/HvyScout_NG_US.png"
+        ]
+    },
+    {
+        "units": [
+            "MANPAD_Stinger_C_US"
+        ],
+        "background": "Manpad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet",
+            "Goggles"
+        ],
+        "replace": "M16_Manpad_Camouflage_Helmet_Goggles.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/MANPAD_Stinger_C_US.png"
+        ]
+    },
+    {
+        "units": [
+            "MANPAD_Redeye_US",
+            "MANPAD_Stinger_NG_US"
+        ],
+        "background": "Manpad",
+        "character": "M16",
+        "attachments": [
+            "Camouflage",
+            "Helmet"
+        ],
+        "replace": "M16_Manpad_Camouflage_Helmet.png",
+        "origin": [
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/MANPAD_Redeye_US.png",
+            "GameData:/Assets/2D/Interface/Common/UnitsIcons/NATO/MANPAD_Stinger_NG_US.png"
+        ]
+    }
+]

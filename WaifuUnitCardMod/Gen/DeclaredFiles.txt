@@ -1,0 +1,2 @@
+ZZ:/PC/Mesh/Pack/ModTest/Mesh_All.spk
+ZZ:/PC/TextureProxy/Pack/ModTest/Mesh_All.ndfbin
