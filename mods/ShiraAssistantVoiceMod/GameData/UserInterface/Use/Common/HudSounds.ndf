@@ -1,0 +1,64 @@
+HudSoundOnUnitDestroyed is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Warning_Friendly_Unit_Has_Been_Eliminated.wav"
+)
+HudSoundFlarePlaced is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/A_New_Request_Beacon_Established.wav"
+)
+HudSoundFlareHelpPlaced is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/A_New_Help_Beacon_Established.wav"
+)
+HudSoundFlareCustomPlaced is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/A_New_Info_Beacon_Established.wav"
+)
+HudSoundFlareSpottedPlaced is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/A_New_Spot_Beacon_Established.wav"
+)
+HudSoundFlareAttkPlaced is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/A_New_Aggressive_Beacon_Established.wav"
+)
+HudSoundAirContact is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Alert_Detecting_Hostile_Aircraft.wav"
+)
+HudSoundAlarm is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Alert_We_Are_Losing_A_Sector.wav"
+)
+HudSoundGainSector is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/We_Have_Gained_A_Sector.wav"
+)
+HudSoundEnnemyGainSector is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Alert_Opponents_Have_Gained_A_Sector.wav"
+)
+HudSoundUnitContact is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Alert_Detecting_Hostile_Ground_Units.wav"
+)
+HudSoundOnUnitUnderAttack is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/Warning_Friendly_Unit_Is_Under_Attack.wav"
+)
+HudSoundOnObjectiveCaptured is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/We_Have_Captured_An_Objective.wav"
+)
+HudSoundOnObjectiveLost is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/We_Have_Lost_An_Objective.wav"
+)
+HudSoundOnVictory is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/The_Opponents_Have_Been_Defeated_We_Are_Victorious.wav"
+)
+HudSoundOnDefeat is TemplateSoundDescriptor
+(
+    FileName  = "GameData:/Assets/Sounds/Hud/The_Opponents_Are_In_Control_Now_We_Have_Lost_The_Battlefield.wav"
+)
